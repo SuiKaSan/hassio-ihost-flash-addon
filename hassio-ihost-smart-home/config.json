@@ -1,6 +1,6 @@
 {
     "name": "Test Smart Home Add-on",
-    "version": "1.3.12",
+    "version": "1.3.13",
     "slug": "test_sonoff_smart_home_addon",
     "description": "This is description",
     "url": "https://github.com/iHost-Open-Source-Project/hassio-ihost-addon/tree/master/hassio-ihost-hardware-control",
@@ -36,7 +36,8 @@
             "server": "str?",
             "username": "str?",
             "password": "str?"
-        }
+        },
+        "mdns_multi_interface": "bool?"
     },
     "image": "ghcr.io/suikasan/ha-smart-home-addon-{arch}",
     "homeassistant": "2025.9.2"
